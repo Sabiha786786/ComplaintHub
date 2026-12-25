@@ -42,8 +42,8 @@ Open your browser at: **http://localhost:5000**
 
 | Role  | Email                       | Password   |
 |-------|-----------------------------|------------|
-| Admin | admin@complainthub.com      | admin123   |
-| User  | user@complainthub.com       | user123    |
+| Admin | admin@complainthub.com      | password   |
+| User  | user@complainthub.com       | password    |
 
 ---
 
